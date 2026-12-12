@@ -14,7 +14,7 @@ SaveWell wants to understand how members contribute to its savings plans. Which 
 ## Dashboard
 
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 
 
